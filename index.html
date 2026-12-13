@@ -32,17 +32,11 @@
       background-color: #ffa500;
     }
 
-    /* Positionnement des liens */
+    /* Corner links */
 
     #top-left {
       top: 20px;
       left: 20px;
-    }
-
-    #top-middle {
-      top: 20px;
-      left: 50%;
-      transform: translateX(-50%);
     }
 
     #top-right {
@@ -59,6 +53,14 @@
       bottom: 20px;
       right: 20px;
     }
+
+    /* Center INFO button */
+
+    #center-middle {
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
   </style>
 </head>
 
@@ -66,7 +68,7 @@
 
   <a href="page1.html" id="top-left">POS</a>
 
-  <a href="page5.html" id="center">INFO</a>
+  <a href="page5.html" id="center-middle">INFO</a>
 
   <a href="page2.html" id="top-right">T</a>
 
