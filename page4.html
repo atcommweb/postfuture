@@ -1,14 +1,15 @@
-
+```html
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projet d'Art - Page 1</title>
+
   <style>
-    Rejeter l'américanisation embrasser vos soeurs
     body {
       margin: 0;
-      height: 100vh;
+      min-height: 100vh;
       font-family: Arial, sans-serif;
       background-color: #f5f5f5;
       display: flex;
@@ -17,16 +18,21 @@
       position: relative;
     }
 
-    /* Image centrée */
-    .center-image {
-      max-width: 60%;
-      max-height: 60%;
-      border: 5px solid #ccc;
-      border-radius: 10px;
+    /* YouTube video */
+    .video-container {
+      width: 80%;
+      max-width: 1000px;
+      aspect-ratio: 16 / 9;
       box-shadow: 0 0 20px rgba(0,0,0,0.3);
     }
 
-    /* Style des liens */
+    .video-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Corner links */
     a {
       position: absolute;
       padding: 10px 20px;
@@ -42,7 +48,6 @@
       background-color: #ffa500;
     }
 
-    /* Positionnement des liens */
     #top-left {
       top: 20px;
       left: 20px;
@@ -62,18 +67,33 @@
       bottom: 20px;
       right: 20px;
     }
+
+    @media (max-width: 600px) {
+      .video-container {
+        width: 95%;
+      }
+    }
   </style>
 </head>
+
 <body>
 
-  <!-- Hyperliens aux 4 coins -->
+  <!-- Corner links -->
   <a href="page1.html" id="top-left">Po</a>
   <a href="page2.html" id="top-right">ssst</a>
   <a href="page3.html" id="bottom-left">FUT</a>
   <a href="page4.html" id="bottom-right">uRe</a>
 
-  <!-- Image centrée -->
-  <iframe src="https://drive.google.com/drive/u/0/search?q=post" width="640" height="480"></iframe>
+  <!-- YouTube video -->
+  <div class="video-container">
+    <iframe
+      src="https://www.youtube.com/embed/VIDEO_ID"
+      title="Post Futur Video"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
 
 </body>
 </html>
+```
